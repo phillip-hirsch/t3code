@@ -28,7 +28,7 @@ await build({
     },
   },
   assetsInclude: ["**/*.wasm"],
-  worker: { format: "es" },
+  worker: { format: "es", rollupOptions: { output: { codeSplitting: false } } },
   build: {
     outDir: out,
     emptyOutDir: true,
